@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+outputs/segmented/
+
+venv/
+.idea/
+.vscode/

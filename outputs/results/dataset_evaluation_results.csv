@@ -1,0 +1,4 @@
+Method,Precision,Recall,Dice,IoU
+Otsu Thresholding,0.6396,0.7133,0.6553,0.5138
+K-Means Clustering,0.5672,0.6412,0.5788,0.4392
+Watershed,0.6236,0.3881,0.4556,0.3441
